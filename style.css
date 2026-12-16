@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+}
+
+.login-container {
+  text-align: center;
+  margin-top: 120px;
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+  border-radius: 10px;
+}
+
+button {
+  background: #00c6ff;
+  padding: 10px 20px;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.card {
+  background: white;
+  color: black;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
